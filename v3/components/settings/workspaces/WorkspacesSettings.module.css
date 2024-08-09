@@ -1,0 +1,86 @@
+.list {
+  list-style: none;
+  margin-bottom: 16px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-accent);
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.identity {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.name {
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.meta {
+  color: var(--color-primary);
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+.actions {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+
+.item:hover .actions,
+.item:focus-within .actions {
+  opacity: 1;
+}
+
+.iconAction {
+  padding: 4px;
+  border: none;
+  background: none;
+  color: var(--color-primary);
+  border-radius: 0;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.iconAction:hover {
+  background: none;
+  color: var(--color-accent);
+}
+
+.iconAction:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.iconAction svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  display: block;
+}
+
+.createButtonRow {
+  margin-top: 16px;
+}
+
+.emptyState {
+  color: var(--color-primary);
+  opacity: 0.7;
+  margin-bottom: 16px;
+}

@@ -18,15 +18,41 @@
 
 .actions {
   display: flex;
-  gap: 12px;
+  gap: 4px;
+  align-items: center;
+  opacity: 0;
+  transition: opacity 0.2s;
 }
 
-.actionButton {
-  background: none;
+.editorRow:hover .actions,
+.editorRow:focus-within .actions {
+  opacity: 1;
+}
+
+.iconAction {
+  padding: 4px;
   border: none;
-  cursor: pointer;
+  background: none;
   color: var(--color-primary);
-  padding: 0;
-  font: inherit;
-  text-decoration: underline;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.iconAction:hover {
+  color: var(--color-accent);
+}
+
+.iconAction:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.iconAction svg {
+  width: 14px;
+  height: 14px;
+  fill: currentColor;
+  display: block;
 }
