@@ -1,3 +1,8 @@
+<!-- imported-from-upstream -->
+**Originally created by [@pawelmalak](https://github.com/pawelmalak) in [pawelmalak/flame](https://github.com/pawelmalak/flame).** Imported under the **MIT** license with the original commit history, license, and credits preserved.
+
+---
+
 # Flame
 
 ![Homescreen screenshot](.github/home.png)
